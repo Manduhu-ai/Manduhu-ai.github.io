@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://manduhu-ai.github.io/sitemap.xml
